@@ -56,7 +56,17 @@ You need Claude Code and Python 3. There are no other dependencies.
 Or paste this into Claude Code:
 
 ```
-Install the memory bridge from https://github.com/johanneskoski/compaction-bridge. Clone the repository or download its raw files; do not retype the script. Save memory_bridge.py as ~/.claude/memory-bridge/memory_bridge.py. If an older version is already there, replace it. Test it first: feed it a PreCompact event whose transcript_path is this conversation's transcript, and show me what was saved. Then feed it a SessionStart event with source "compact" and the same session_id, and show me the output. Once I approve the result, add the PreCompact hook and the SessionStart hook (matcher "compact") from settings-example.json to ~/.claude/settings.json, unless they are already there. Keep any other hooks.
+Install the memory bridge from https://github.com/johanneskoski/compaction-bridge.
+Clone the repository or download its raw files; do not retype the script.
+Save memory_bridge.py as ~/.claude/memory-bridge/memory_bridge.py.
+If an older version is already there, replace it.
+Test it first: feed it a PreCompact event whose transcript_path is this
+conversation's transcript, and show me what was saved. Then feed it a
+SessionStart event with source "compact" and the same session_id, and show
+me the output.
+Once I approve the result, add the PreCompact hook and the SessionStart hook
+(matcher "compact") from settings-example.json to ~/.claude/settings.json,
+unless they are already there. Keep any other hooks.
 ```
 
 ## Settings
