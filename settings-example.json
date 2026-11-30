@@ -1,0 +1,11 @@
+{
+  "hooks": {
+    "PreCompact": [
+      {"hooks": [{"type": "command", "command": "python3 ~/.claude/memory-bridge/memory_bridge.py"}]}
+    ],
+    "SessionStart": [
+      {"matcher": "compact",
+       "hooks": [{"type": "command", "command": "python3 ~/.claude/memory-bridge/memory_bridge.py"}]}
+    ]
+  }
+}
